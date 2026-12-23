@@ -1,0 +1,18 @@
+---
+layout: default
+title: ぼくらのエンジニアリング奮闘記
+---
+
+### episode. 8
+
+<iframe src="https://open.spotify.com/embed/episode/4RtsBrZghsu0uHduYBNiDS" height="152px" width="400px" frameborder="0" scrolling="no"></iframe>
+BGM: MusMus  
+配信開始日: 2026/12/23  
+収録日: 2026/12/01
+
+#### コンテンツ
+1. オープニング
+2. 家族と健康が大事だよね
+3. AIとの疲れない範囲でのかかわり方
+4. 技術の基礎体力への投資
+5. エンディング
